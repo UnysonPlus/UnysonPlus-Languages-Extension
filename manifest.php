@@ -8,7 +8,7 @@ $manifest['name']        = __( 'Languages', 'fw' );
 $manifest['slug']        = 'unysonplus-languages';
 $manifest['description'] = __( 'Run the site in several languages: a language for every page and post, each translation linked to its original, /fr/-style addresses, hreflang, translated menus, and a Language Switcher element. Pairs with the AI Assistant\'s page translation.', 'fw' );
 
-$manifest['version']    = '1.0.0';
+$manifest['version']    = '1.0.1';
 $manifest['display']    = true;
 $manifest['standalone'] = true;
 $manifest['thumbnail']  = 'thumbnail.svg';
